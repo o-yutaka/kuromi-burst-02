@@ -1,0 +1,11 @@
+{
+ "lo": 48000,
+ "hi": 96000,
+ "mode": "both",
+ "host": "runnervm5g69j",
+ "start": 1796378969.336612,
+ "tprime": -5.3,
+ "screen_jobs": 48000,
+ "full_jobs": 465,
+ "end": 1796380227.4883742
+}
